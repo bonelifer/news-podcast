@@ -6,6 +6,8 @@ It reads RSS feeds, has the [Antigravity CLI](https://github.com/google-antigrav
 with [Piper](https://github.com/rhasspy/piper) text-to-speech. Each section
 can use its own voice.
 
+Part of [MPD Music Tools](https://github.com/bonelifer/mpd-music-tools), a list of related tools for MPD, myMPD and music libraries.
+
 The default setup covers Hot Springs and Arkansas, US and world news, and
 technology. It makes a briefing of about 20 minutes at 6:00 AM each day and
 saves it as `~/Podcasts/news/YYYY-MM-DD/YYYY-MM-DD - Title.mp3`, where `agy` writes the
